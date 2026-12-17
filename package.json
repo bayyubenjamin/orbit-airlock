@@ -1,0 +1,27 @@
+{
+  "name": "orbitairlock",
+  "version": "0.1.0",
+  "description": "OrbitAirlock: deterministic policy firewall for Stellar agent payments. Inspect untrusted transaction XDR before signing; build approved unsigned payments and 2-of-2 co-signer setup. No keys, no signing.",
+  "main": "src/index.js",
+  "directories": {
+    "example": "examples",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/index.js examples/intent.json examples/policy.json",
+    "demo": "node src/index.js examples/intent.json examples/policy.json",
+    "inspect": "node src/index.js inspect",
+    "demo:rejected": "node src/index.js examples/intent-rejected.json examples/policy.json; true"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
